@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
+import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const geistSans = Geist({
@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Slincom Technologies",
-  description: "Innovating SaaS for Tomorrow",
+  title: "Slincom Technologies - Custom Web & Mobile Apps",
+  description: "Your trusted partner for full-stack development, from design to deployment.",
 };
 
 export default function RootLayout({
@@ -27,9 +27,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50 text-gray-800 flex flex-col min-h-screen`}
       >
-        <Navbar />
+        <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
       </body>

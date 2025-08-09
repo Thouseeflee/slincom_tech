@@ -3,19 +3,19 @@ import Link from 'next/link';
 
 const CTASection = () => {
   return (
-    <section className="bg-gradient-to-r from-primary to-blue-600 text-white">
-      <div className="container mx-auto px-4 py-16 text-center">
-        <h2 className="text-4xl font-bold mb-4">
-          Ready to Transform Your Workflow?
+    <section className="bg-gray-800">
+      <div className="container mx-auto px-4 py-20 text-center">
+        <h2 className="text-4xl font-bold text-white mb-4">
+          Have a project in mind?
         </h2>
-        <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-          Join thousands of teams who are already building their success on the Slincom platform. Get started today.
+        <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+          Let's build something great together. Tell us about your idea, and we'll get back to you with a plan.
         </p>
         <Link
-          href="/get-started"
-          className="bg-white text-primary font-bold text-xl px-10 py-4 rounded-full hover:bg-gray-100 transition-colors"
+          href="/contact"
+          className="bg-white text-gray-800 font-bold text-xl px-10 py-4 rounded-full hover:bg-gray-200 transition-colors"
         >
-          Get Started Now
+          Start a Project
         </Link>
       </div>
     </section>
